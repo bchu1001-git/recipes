@@ -1,10 +1,30 @@
 # Setup: the steps only the owner can take
 
-These need a sign-in on GitHub or the iPhone, so nobody else can do them. Replace `YOUR-USERNAME`
-with the personal GitHub username. GitHub renames its buttons now and then; if a name here does not
-match what is on screen, look for the closest one.
+These need a sign-in on GitHub or the iPhone, so nobody else can do them. "The owner" here is whoever
+runs a copy of the app. Replace `YOUR-USERNAME` with that personal GitHub username. GitHub renames its
+buttons now and then; if a name here does not match what is on screen, look for the closest one.
 
-## Part 1: put the app online (about 20 minutes, once)
+## Part 1: put the app online
+
+There are two ways. The first is for trying the app or using it as it is. The second is for anyone who
+will change the code and publish it from a computer.
+
+### Copy this repository (about 5 minutes)
+
+1. Sign in to github.com with the personal account. On the page of the repository you are copying,
+   click **Use this template**, then **Create a new repository**. If that button is not there, click
+   **Fork** instead.
+2. Owner: your personal account. Visibility: **Public**, because GitHub Pages on the free plan serves
+   only public repositories. Name it `recipes` if you may later publish changes with
+   `scripts/publish.sh`, which expects that name.
+3. Click **Create repository** (or **Create fork**), then go on to step 4, Turn on Pages.
+
+A copy made from a template starts with one commit and none of the original's history; a fork keeps the
+history. Either way, your copy changes only when you change it.
+
+### Or publish it from a computer (about 20 minutes, once)
+
+Steps 1 to 3 put the code from a folder on your computer online. Skip them if you copied the repository.
 
 ### 1. Create the repository
 
@@ -55,7 +75,8 @@ The second command asks for a password. Paste the key from step 2. It is used on
 1. On the repository's page, **Settings**, then **Pages** in the left column.
 2. Under "Build and deployment", Source: **Deploy from a branch**.
 3. Branch: **main**, folder **/ (root)**. Click **Save**.
-4. Wait about a minute, then open `https://YOUR-USERNAME.github.io/recipes/`.
+4. Wait about a minute, then open `https://YOUR-USERNAME.github.io/recipes/` (with your repository's
+   name in place of `recipes` if you chose another).
 
 ### 5. Add it to the iPhone and the Mac
 
@@ -84,10 +105,10 @@ Worth knowing:
 
 **Mac.** Open the address in Safari, then File, **Add to Dock**.
 
-### 6. Try the Clock timer test
+### 6. Timers
 
-On the iPhone, open Recipes from its Home Screen icon, go to Settings, and tap **Try the Clock timer**.
-The page explains the rest.
+Timers in the kitchen view run inside the app with nothing to set up. To have them run in the iPhone's
+Clock app instead, so that they ring with the phone locked, see "The Recipe Timer Shortcut" in Part 4.
 
 ## Part 2: a second Mac
 
@@ -211,7 +232,7 @@ Both Shortcuts appear in Safari's share sheet: Apple notes that a Shortcut that 
 offered for web pages too, since a page can contain pictures. Their names say which is which; for a
 web page, use Save Webpage to Recipes.
 
-To try the reader on a computer first, see "Run the tests" in the README.
+To try the reader on a computer first, see "Run the tests" in the [README](../README.md#run-the-tests).
 
 **The "Recipe Timer" Shortcut.** Only needed if timers in the kitchen view should run in the
 iPhone's Clock app, where they ring even with the phone locked. Without it, timers run inside Recipes

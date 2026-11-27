@@ -1,7 +1,8 @@
 # Working on Recipes
 
-A personal recipe app served from GitHub Pages. Read `README.md` first, then `docs/decisions.md`
-(what the owner chose, and why) and `docs/architecture.md` (how it is built and what comes next).
+A personal recipe app served from GitHub Pages. Read `README.md` first (what it is, its limits,
+running, testing and publishing it, and where each file is), then `docs/decisions.md` (what the owner
+chose, and why) and `docs/architecture.md` (how it is built, and what was tried on what).
 
 ## Rules that keep this project simple
 
@@ -35,5 +36,8 @@ no names, email addresses or employer in code, docs, commit messages or test dat
 
 ## Keep the docs true
 
-When a feature is finished, move it from "not built yet" to "built" in `README.md`, and update
-`docs/architecture.md` if how it works differs from the plan there.
+When a feature is finished, add it to the features at the top of `README.md` and take it out of
+"Limitations" there and of "Not built" in `docs/limitations.md`; keep both lists true, the short one
+short. Keep the number of tests under "Run the tests" in `README.md` true. Update
+`docs/architecture.md` if how it works differs from the plan there, and its table of what was tried
+when something is tried on a real device. A new file goes into the "What is where" table in `README.md`.
