@@ -53,7 +53,9 @@ The screenshots show the three made-up example recipes the app comes with.
 **Cooking from the kitchen view.** A step's time becomes a timer in the iPhone's Clock app, the app
 comes back by itself, and ingredients are ticked off along the way:
 
+<p align="center">
 <img src="docs/images/kitchen-view.gif" width="300" alt="A screen recording of the kitchen view: moving through the steps, starting a five minute timer that appears at the top of the iPhone's screen, and ticking off two ingredients">
+</p>
 
 The clip was recorded on the owner's iPhone and shows a recipe from the owner's own library, saved
 from the site it names.
